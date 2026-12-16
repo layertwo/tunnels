@@ -1,6 +1,6 @@
 # frps on distroless: upstream's binary, without a shell. The tag and digest move together with the
 # github.com/fatedier/frp version in go.mod (Renovate groups them).
-FROM ghcr.io/fatedier/frps:v0.72.0@sha256:17abb20dd392557a44070d9726954630c0eb1f7a9bd6ead5ae9150d165179ea4 AS frps
+FROM ghcr.io/fatedier/frps:v0.72.1@sha256:046bd956b6c3cae4ce0756081536ec09d2fe797b4e55a0dcea3e8b63123a6b1a AS frps
 
 FROM gcr.io/distroless/static:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
 COPY --from=frps /usr/bin/frps /usr/bin/frps
