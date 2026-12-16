@@ -2,6 +2,6 @@
 # github.com/fatedier/frp version in go.mod (Renovate groups them).
 FROM ghcr.io/fatedier/frps:v0.72.1@sha256:046bd956b6c3cae4ce0756081536ec09d2fe797b4e55a0dcea3e8b63123a6b1a AS frps
 
-FROM gcr.io/distroless/static:nonroot@sha256:aafe993665bf6200db38a02c11a9351e782a84b6a45e7f33b6695638c88e3931
+FROM gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 COPY --from=frps /usr/bin/frps /usr/bin/frps
 ENTRYPOINT ["/usr/bin/frps"]
